@@ -18,7 +18,7 @@ jobs:
           persist-credentials: false
           fetch-depth: 2
           lfs: true
-      - uses: pratikjeware/modelsentry/action@462d1c87f22653ca4bba62a134f5953753d83402
+      - uses: pratikjeware/modelsentry/action@a202b5a18810cf6d3e8ec4748ed387dfa3c868ab
         with:
           # Code scanning is free for public repositories only.
           upload-sarif: ${{ !github.event.repository.private }}
